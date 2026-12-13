@@ -1,0 +1,1 @@
+Place static assets in this folder, e.g. logo.svg, favicon.ico, and social preview images.
